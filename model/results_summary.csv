@@ -1,0 +1,4 @@
+Model,Accuracy,F1,ROC-AUC,Train Time
+XGBoost,0.5208,0.5128,0.8214,59.27
+LightGBM,0.5567,0.5489,0.8253,24.86
+CatBoost,0.5301,0.5226,0.8294,77.99
